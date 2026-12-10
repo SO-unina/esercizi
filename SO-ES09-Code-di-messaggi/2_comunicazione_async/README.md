@@ -1,6 +1,6 @@
 ## Esercizio. Problema Produttori/Consumatori con coda di messaggi asincrona
 
-*Scrivere un'applicazione concorrente che implementi il problema dei Produttori/Consumatori singolo buffer utilizzando un protocollo di scambio di messaggi con invio asincrono.
+*Scrivere un'applicazione concorrente che implementi il problema dei Produttori/Consumatori con coda circolare utilizzando un protocollo di scambio di messaggi con invio asincrono.
 Il programma crei dei processi che agiscano da produttori e consumatori, utilizzando una coda di messaggi POSIX per produrre e consumare valori di tipo char[]. La sincronizzazione tra produttori e consumatori deve avvenire tramite l'utilizzo delle primitive di mq_send() e mq_receive()*
 
 Analizzare il file [procedure.c](procedure.c) in cui vengono implementate le funzioni di produzione e consumazione, e il file [p_c_msg.c](p_c_msg.c) dove vengono inizializzate le chiamate necessarie. Si noti che:
